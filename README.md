@@ -7,11 +7,19 @@ Xây dựng AI agent chạy trên điện thoại, thí nghiệm neuralese — A
 ## Featured projects
 
 - **[nemro](https://github.com/song-nguyet/nemro)** — Free, open-source Flutter app for exploring the AI–brain loop without EEG hardware. Bilingual Vietnamese–English, local-first, no tracking.
-- **[holoneuralese](https://github.com/song-nguyet/holoneuralese)** — Neuralese experiments: agents exchanging continuous thought vectors, holographic composition, resonator factorization, MCP server. Measured, not hyped.
-- **[neuralese-stego-sspj](https://github.com/song-nguyet/neuralese-stego-sspj)** — Can hidden messages ride inside AI latent vectors? Steganography attacks on neuralese channels, and spectral defenses against them.
-- **[axiom-latentshark](https://github.com/song-nguyet/axiom-latentshark)** — Deep-science engine and 3D observatory in Rust: wiretap detection on packet captures, a dependent-type kernel, PDE simulation studio.
 - **[ai-lab-cockpit](https://github.com/song-nguyet/ai-lab-cockpit)** — One Android cockpit to control Hermes Agent, AI-Scientist-v2, Evolver, OpenHands and Ollama/vLLM from your phone.
 - **[emrg](https://github.com/song-nguyet/emrg)** — EMRG, a self-evolving AI agent architecture. My branches add Android companions with cryptographically locked pairing and on-phone Termux execution.
+
+## Post-Language AI (Neuralese Hexalogy)
+
+Live WebGPU/WASM & In-Browser Real-LLM PWA Arena: **[song-nguyet.github.io](https://song-nguyet.github.io/)** · **[Unified Monograph PDF (`v2.0`)](https://github.com/song-nguyet/jko-neuralese/releases/download/v2.0.0/Post_Language_AI_Unified_Monograph_v2.0.pdf)**
+
+- **[neuralese-stego-sspj](https://github.com/song-nguyet/neuralese-stego-sspj)** (`v2.0.0`) — Can hidden messages ride inside AI latent vectors? Null-space steganography attacks and `SSPJ` spectral firewall verified on real `Qwen2.5-0.5B` $\leftrightarrow$ `SmolLM2-135M` Safetensors weights + dual compiled PDFs.
+- **[holoneuralese](https://github.com/song-nguyet/holoneuralese)** (`v2.0.0`) — Agents exchanging continuous thought vectors on a universal unitary Fourier-phase torus (`Qwen2.5 + GPT-2 + SmolLM2`), Byzantine Riemannian consensus, zero-trust `ntp1-zk://`, resonator factorization, MCP server. Measured, not hyped.
+- **[axiom-latentshark](https://github.com/song-nguyet/axiom-latentshark)** (`v2.0.0`) — Zero-dependency Rust forensics & 3D observatory: `.npcap` BBP random-matrix wiretap radar, Sparse Crosscoder Causal GDB, dependent-type $\lambda C$ + inductive `Nat` proof kernel ($\forall n \in \mathbb{N}$), and symplectic PDE studio.
+- **[sheaf-neuralese](https://github.com/song-nguyet/sheaf-neuralese)** (`v2.0.0`) — Cellular sheaf cohomology $H^1(\mathcal{K};\mathcal{F})$ in zero-dependency Rust + WASM SIMD128: Polar Procrustes $O(d)$ transport maps, real 3-LLM cycle holonomy discovery, discrete Hodge decomposition & $\mathbb{F}_2$ persistent homology.
+- **[jko-neuralese](https://github.com/song-nguyet/jko-neuralese)** (`v2.0.0`) — Non-equilibrium thermodynamics for latent reasoning: 1D/2D Maas–JKO Wasserstein-2 Fokker–Planck Kramers tunneling (escaping local minima where greedy CoT gets stuck), entropic Schrödinger bridges & 3-family real LLM empirical suite.
+- **[koopman-neuralese](https://github.com/song-nguyet/koopman-neuralese)** (`v1.0.0`) — Infinite-dimensional Koopman operator linearization (`EDMD`, `2.97e10×` multi-step rollout precision over linear probes) and Lasry–Lions coupled HJB/Fokker–Planck Mean-Field Nash Games for `10,000+` agent swarms.
 
 ## What I explore
 
@@ -22,4 +30,4 @@ Xây dựng AI agent chạy trên điện thoại, thí nghiệm neuralese — A
 
 ## Stack
 
-Python · Dart/Flutter · Rust · Kotlin · Termux · Ollama · ffmpeg · GLSL
+Python · Dart/Flutter · Rust · WebAssembly/WebGPU · Kotlin · Termux · Ollama · ffmpeg · GLSL
