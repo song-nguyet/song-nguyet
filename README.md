@@ -11,6 +11,8 @@ Xây dựng AI agent chạy trên điện thoại, thí nghiệm neuralese — A
 - **[neuralese-sdk](https://github.com/song-nguyet/neuralese-sdk)** (`v3.0.0`) — Zero-dependency Rust CLI unifying 10 Decalogy layers, native `.safetensors` executor, local HTTP firewall proxy & MCP server.
 - **[neuralese-pocket-lab](https://github.com/song-nguyet/neuralese-pocket-lab)** (`v3.0.0`) — Offline signed Android APK: 7-mode 60 FPS 3D observatory, embedded LLVM `wasm32` SIMD128 kernels & local `127.0.0.1:17890` Ollama scanner.
 
+**Roadmap 2027 →** [Neuralese 2027 — From Decalogy to Protocol](https://github.com/song-nguyet/song-nguyet.github.io/blob/main/ROADMAP.md)
+
 ## Also building
 
 - **[nemro](https://github.com/song-nguyet/nemro)** — Free, open-source Flutter app for exploring the AI–brain loop without EEG hardware. Bilingual Vietnamese–English, local-first, no tracking.
