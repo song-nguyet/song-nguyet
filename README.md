@@ -4,13 +4,25 @@ Building AI agents that run on a phone, experimenting with neuralese — AI exch
 
 Xây dựng AI agent chạy trên điện thoại, thí nghiệm neuralese — AI trao đổi vector liên tục thay vì chữ — và làm phim bằng AI.
 
-## Featured projects
+## Start here
+
+- **[song-nguyet.github.io](https://song-nguyet.github.io/)** — Live 7-mode 3D Neuralese Decalogy observatory, 5-act 1080p film, `NeuraleseBench-v1` leaderboard & real-LLM PWA arena.
+- **[jko-neuralese](https://github.com/song-nguyet/jko-neuralese)** (`v5.0.0`) — Cross-family 30-layer `Qwen2.5-0.5B → SSPJ → SmolLM2-135M` continuous latent relay, 30L SmolLM2 Latent-CoT adapter, 3-LLM `.safetensors` bridge & Grand Decalogy monograph.
+- **[neuralese-sdk](https://github.com/song-nguyet/neuralese-sdk)** (`v3.0.0`) — Zero-dependency Rust CLI unifying 10 Decalogy layers, native `.safetensors` executor, local HTTP firewall proxy & MCP server.
+- **[neuralese-pocket-lab](https://github.com/song-nguyet/neuralese-pocket-lab)** (`v3.0.0`) — Offline signed Android APK: 7-mode 60 FPS 3D observatory, embedded LLVM `wasm32` SIMD128 kernels & local `127.0.0.1:17890` Ollama scanner.
+
+## Also building
 
 - **[nemro](https://github.com/song-nguyet/nemro)** — Free, open-source Flutter app for exploring the AI–brain loop without EEG hardware. Bilingual Vietnamese–English, local-first, no tracking.
 - **[ai-lab-cockpit](https://github.com/song-nguyet/ai-lab-cockpit)** — One Android cockpit to control Hermes Agent, AI-Scientist-v2, Evolver, OpenHands and Ollama/vLLM from your phone.
-- **[emrg](https://github.com/song-nguyet/emrg)** — EMRG, a self-evolving AI agent architecture. My branches add Android companions with cryptographically locked pairing and on-phone Termux execution.
+- **[emrg](https://github.com/song-nguyet/emrg)** — EMRG, a self-evolving AI agent architecture (fork of [`argszero/emrg`](https://github.com/argszero/emrg)); my branches add Android companions with cryptographically locked pairing and on-phone Termux execution.
 
-## Post-Language AI (Neuralese Decalogy v5.0 — 12 Repositories, 30L Cross-LLM Relay, APK v3.0 & SDK v3.0)
+## The 12-repository Neuralese Decalogy
+
+<details>
+<summary><b>All 12 repositories, weights, PDFs &amp; benchmark results</b> — click to expand</summary>
+
+
 
 Live 7-Mode 3D Observatory, 5-Act 1080p 3D Film, `NeuraleseBench-v1` Leaderboard & Real-LLM PWA Arena: **[song-nguyet.github.io](https://song-nguyet.github.io/)** · **[Signed Android APK (`v3.0`)](https://github.com/song-nguyet/neuralese-pocket-lab/releases/download/v3.0.0/Neuralese_Pocket_Lab_v3.0.0.apk)** · **[Qwen2.5→SmolLM2 30L Relay (`.safetensors`)](https://github.com/song-nguyet/jko-neuralese/releases/download/v5.0.0/qwen_to_smollm2_30L_relay.safetensors)** · **[30L SmolLM2 Adapter (`.safetensors`)](https://github.com/song-nguyet/jko-neuralese/releases/download/v5.0.0/latent_thought_smollm2_30L.safetensors)** · **[Grand Monograph PDF (`v5.0`)](https://github.com/song-nguyet/jko-neuralese/releases/download/v5.0.0/Post_Language_AI_Unified_Monograph_v5.0.pdf)** · **[arXiv Bundle (`.tar.gz`)](https://github.com/song-nguyet/jko-neuralese/releases/download/v5.0.0/Post_Language_AI_Decalogy_arXiv_v5.0.tar.gz)**
 
@@ -26,6 +38,8 @@ Live 7-Mode 3D Observatory, 5-Act 1080p 3D Film, `NeuraleseBench-v1` Leaderboard
 - **[axiom-latentshark](https://github.com/song-nguyet/axiom-latentshark)** (`v2.0.0`) — Zero-dependency Rust forensics & 3D observatory: `.npcap` BBP random-matrix wiretap radar, Sparse Crosscoder Causal GDB, dependent-type $\lambda C$ + inductive `Nat` proof kernel ($\forall n \in \mathbb{N}$), and symplectic PDE studio.
 - **[holoneuralese](https://github.com/song-nguyet/holoneuralese)** (`v2.0.0`) — Agents exchanging continuous thought vectors on a universal unitary Fourier-phase torus (`Qwen2.5 + GPT-2 + SmolLM2`), Byzantine Riemannian consensus, zero-trust `ntp1-zk://`, resonator factorization, MCP server. Measured, not hyped.
 - **[neuralese-stego-sspj](https://github.com/song-nguyet/neuralese-stego-sspj)** (`v2.0.0`) — Null-space steganography attacks and `SSPJ` spectral firewall verified on real `Qwen2.5-0.5B` $\leftrightarrow$ `SmolLM2-135M` Safetensors weights + dual compiled PDFs.
+
+</details>
 
 ## What I explore
 
