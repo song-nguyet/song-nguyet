@@ -1,5 +1,7 @@
 # Song Nguyệt
 
+> 📖 **[HoloNeuralese Explained — scientific explainer EN/VI / Giải thích khoa học song ngữ](https://song-nguyet.github.io/holoneuralese/explained.html)**
+
 Building AI agents that run on a phone, experimenting with neuralese — AI exchanging continuous vectors instead of text — and making AI films.
 
 Xây dựng AI agent chạy trên điện thoại, thí nghiệm neuralese — AI trao đổi vector liên tục thay vì chữ — và làm phim bằng AI.
