@@ -12,6 +12,7 @@
 > 📖 **[sheaf-neuralese Explained — EN/VI](https://song-nguyet.github.io/sheaf-neuralese-explained.html)**
 > 📖 **[koopman-neuralese Explained — EN/VI](https://song-nguyet.github.io/koopman-neuralese-explained.html)**
 > 📖 **[yang-mills-rg-neuralese Explained — EN/VI](https://song-nguyet.github.io/yang-mills-rg-neuralese-explained.html)**
+> 📖 **[neuralese-stego-sspj Explained — EN/VI](https://song-nguyet.github.io/neuralese-stego-sspj-explained.html)**
 
 Building AI agents that run on a phone, experimenting with neuralese — AI exchanging continuous vectors instead of text — and making AI films.
 
