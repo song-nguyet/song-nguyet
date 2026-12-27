@@ -1,6 +1,7 @@
 # Song Nguyệt
 
 > 📖 **[HoloNeuralese Explained — scientific explainer EN/VI / Giải thích khoa học song ngữ](https://song-nguyet.github.io/holoneuralese/explained.html)**
+> 📖 **[jko-neuralese Explained — EN/VI](https://song-nguyet.github.io/jko-neuralese-explained.html)**
 > 📖 **[quantum-fisher-neuralese Explained — EN/VI](https://song-nguyet.github.io/quantum-fisher-neuralese-explained.html)**
 > 📖 **[jepa-neuralese Explained — EN/VI](https://song-nguyet.github.io/jepa-neuralese-explained.html)**
 > 📖 **[neuralese-pocket-lab Explained — EN/VI](https://song-nguyet.github.io/neuralese-pocket-lab-explained.html)**
