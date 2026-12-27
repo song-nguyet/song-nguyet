@@ -5,6 +5,7 @@
 > 📖 **[neuralese-pocket-lab Explained — EN/VI](https://song-nguyet.github.io/neuralese-pocket-lab-explained.html)**
 > 📖 **[neuralese-sdk Explained — EN/VI](https://song-nguyet.github.io/neuralese-sdk-explained.html)**
 > 📖 **[axiom-latentshark Explained — EN/VI](https://song-nguyet.github.io/axiom-latentshark-explained.html)**
+> 📖 **[koopman-neuralese Explained — EN/VI](https://song-nguyet.github.io/koopman-neuralese-explained.html)**
 
 Building AI agents that run on a phone, experimenting with neuralese — AI exchanging continuous vectors instead of text — and making AI films.
 
