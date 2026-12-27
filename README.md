@@ -6,6 +6,7 @@
 > 📖 **[universal-cognitive-bus Explained — EN/VI](https://song-nguyet.github.io/universal-cognitive-bus-explained.html)**
 > 📖 **[neuralese-sdk Explained — EN/VI](https://song-nguyet.github.io/neuralese-sdk-explained.html)**
 > 📖 **[axiom-latentshark Explained — EN/VI](https://song-nguyet.github.io/axiom-latentshark-explained.html)**
+> 📖 **[category-topos-neuralese Explained — EN/VI](https://song-nguyet.github.io/category-topos-neuralese-explained.html)**
 > 📖 **[ads-cft-neuralese Explained — EN/VI](https://song-nguyet.github.io/ads-cft-neuralese-explained.html)**
 > 📖 **[sheaf-neuralese Explained — EN/VI](https://song-nguyet.github.io/sheaf-neuralese-explained.html)**
 > 📖 **[koopman-neuralese Explained — EN/VI](https://song-nguyet.github.io/koopman-neuralese-explained.html)**
