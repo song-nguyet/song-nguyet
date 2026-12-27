@@ -1,6 +1,7 @@
 # Song Nguyệt
 
 > 📖 **[HoloNeuralese Explained — scientific explainer EN/VI / Giải thích khoa học song ngữ](https://song-nguyet.github.io/holoneuralese/explained.html)**
+> 📖 **[neuralese-pocket-lab Explained — EN/VI](https://song-nguyet.github.io/neuralese-pocket-lab-explained.html)**
 > 📖 **[neuralese-sdk Explained — EN/VI](https://song-nguyet.github.io/neuralese-sdk-explained.html)**
 > 📖 **[axiom-latentshark Explained — EN/VI](https://song-nguyet.github.io/axiom-latentshark-explained.html)**
 
